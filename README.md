@@ -142,7 +142,7 @@ To set up and run this project locally:
    npm run server
    npm run start          
    ```
-  Frontend 
+   Frontend 
     ```bash
    npm run dev        
    ```
