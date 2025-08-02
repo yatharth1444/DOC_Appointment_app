@@ -137,10 +137,16 @@ To set up and run this project locally:
      ```
 
 4. **Run the Application**:
+   Backend
    ```bash
-   npm run dev
+   npm run server
+   npm run start          
    ```
-
+  Frontend 
+    ```bash
+   npm run dev        
+   ```
+  
 ##  Folder Structure
 
 ```plaintext
