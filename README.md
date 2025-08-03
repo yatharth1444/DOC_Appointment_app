@@ -116,8 +116,8 @@ To set up and run this project locally:
 
 1. **Clone the Repository**:
    ```bash
-   git clone https://github.com/your-username/prescripto.git
-   cd prescripto
+   git clone https://github.com/yatharth1444/DOC_Appointment_app.git
+   cd DOC_Appointment_app
    ```
 
 2. **Install Dependencies**:
